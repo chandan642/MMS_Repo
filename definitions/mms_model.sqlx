@@ -1,0 +1,8 @@
+config {
+ type: "view",
+ schema: "test_df"
+}
+
+select Employee_id,
+Salary
+  from `essential-rider-451804-g0.test.employee_table`
